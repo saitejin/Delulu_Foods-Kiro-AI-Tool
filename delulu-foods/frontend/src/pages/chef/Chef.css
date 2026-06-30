@@ -1,0 +1,32 @@
+.chef-page { padding: 36px 0 60px; }
+.chef-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+.chef-header .page-title { margin-bottom: 0; }
+.chef-restaurants { display: flex; flex-direction: column; gap: 12px; margin-bottom: 32px; }
+.chef-restaurant-card { display: flex; justify-content: space-between; align-items: center; padding: 20px 22px; cursor: pointer; border: 1.5px solid var(--border); transition: all 0.2s; flex-wrap: wrap; gap: 12px; }
+.chef-restaurant-card:hover  { border-color: rgba(59,130,246,0.3); transform: translateY(-2px); }
+.chef-restaurant-card.selected { border-color: var(--primary); background: var(--primary-light); }
+.crc-name    { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 16px; font-weight: 800; color: var(--text-1); }
+.crc-cuisine { font-size: 13px; color: var(--text-2); margin-top: 2px; }
+.crc-meta    { display: flex; gap: 8px; font-size: 12px; color: var(--text-3); margin-top: 4px; }
+.crc-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.status-pill { font-size: 12px; font-weight: 800; padding: 4px 12px; border-radius: var(--r-full); letter-spacing: 0.03em; }
+.status-pill.open    { background: var(--green-bg);  color: var(--green);  }
+.status-pill.closed  { background: var(--red-bg);    color: var(--red);    }
+.status-pill.pending { background: var(--yellow-bg); color: var(--yellow); }
+.chef-section-title { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 18px; font-weight: 800; color: var(--text-1); margin-bottom: 14px; }
+.chef-orders-header { margin-bottom: 20px; }
+.order-filters { display: flex; gap: 8px; flex-wrap: wrap; }
+.chef-orders-list { display: flex; flex-direction: column; gap: 14px; }
+.chef-order-card { padding: 18px 20px; }
+.co-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.co-number { font-size: 14px; font-weight: 800; color: var(--text-1); margin-right: 8px; }
+.co-time   { font-size: 12px; color: var(--text-3); }
+.co-items  { font-size: 13px; color: var(--text-2); margin-bottom: 10px; line-height: 1.5; }
+.co-instructions { font-size: 13px; background: var(--bg-3); border-left: 3px solid var(--yellow); padding: 8px 12px; border-radius: 0 var(--r-md) var(--r-md) 0; margin-bottom: 12px; color: var(--text-2); }
+.co-footer { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding-top: 12px; border-top: 1px solid var(--border); }
+.co-total  { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 16px; font-weight: 900; color: var(--text-1); }
+.co-payment { font-size: 12px; color: var(--text-3); background: var(--bg-3); padding: 3px 8px; border-radius: var(--r-full); font-weight: 600; }
+.co-address { font-size: 13px; color: var(--text-2); }
+.register-restaurant-page { padding: 36px 0 60px; }
+.register-form { max-width: 700px; }
+@media (max-width: 600px) { .chef-restaurant-card { flex-direction: column; align-items: flex-start; } }

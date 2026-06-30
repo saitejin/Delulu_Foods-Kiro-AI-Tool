@@ -1,0 +1,13 @@
+.orders-page { padding: 36px 0 60px; }
+.orders-list { display: flex; flex-direction: column; gap: 14px; }
+.order-card { display: block; padding: 22px; transition: all 0.2s; }
+.order-card:hover { transform: translateY(-2px); border-color: rgba(59,130,246,0.3) !important; box-shadow: var(--shadow); }
+.oc-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; }
+.oc-restaurant { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 16px; font-weight: 800; color: var(--text-1); }
+.oc-number { font-size: 12px; color: var(--text-3); margin-top: 3px; }
+.oc-items { font-size: 13px; color: var(--text-2); margin-bottom: 14px; line-height: 1.5; }
+.oc-more  { color: var(--primary); font-weight: 700; margin-left: 4px; }
+.oc-footer { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding-top: 12px; border-top: 1px solid var(--border); }
+.oc-total { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 17px; font-weight: 900; color: var(--text-1); }
+.oc-date  { font-size: 12px; color: var(--text-3); }
+.oc-detail-link { font-size: 13px; color: var(--primary); font-weight: 700; margin-left: auto; }

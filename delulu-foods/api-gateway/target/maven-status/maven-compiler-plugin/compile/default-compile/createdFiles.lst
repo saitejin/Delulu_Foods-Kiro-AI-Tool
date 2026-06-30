@@ -1,0 +1,6 @@
+com\delulufoods\gateway\filter\AuthenticationFilter$Config.class
+com\delulufoods\gateway\util\JwtUtil.class
+com\delulufoods\gateway\filter\AuthenticationFilter.class
+com\delulufoods\gateway\ApiGatewayApplication.class
+com\delulufoods\gateway\filter\RouteValidator.class
+com\delulufoods\gateway\controller\FallbackController.class

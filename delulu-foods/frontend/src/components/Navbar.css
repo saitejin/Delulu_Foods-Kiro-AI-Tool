@@ -1,0 +1,57 @@
+.navbar {
+  background: rgba(13,13,13,0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 200;
+}
+.navbar-inner {
+  display: flex; align-items: center;
+  justify-content: space-between; height: 62px;
+}
+.navbar-brand {
+  display: flex; align-items: center; gap: 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 20px; font-weight: 900;
+  color: var(--text-1); letter-spacing: -0.02em;
+}
+.navbar-brand span {
+  background: linear-gradient(135deg, #3B82F6, #60A5FA);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.navbar-links { display: flex; align-items: center; gap: 4px; }
+.nav-link {
+  padding: 7px 13px; font-size: 14px; font-weight: 500;
+  color: var(--text-2); border-radius: var(--r-md);
+  transition: all 0.15s; position: relative;
+}
+.nav-link:hover  { color: var(--text-1); background: var(--bg-3); }
+.nav-link.active { color: var(--primary); background: var(--primary-light); }
+.cart-link {
+  font-size: 18px; width: 38px;
+  display: flex; align-items: center; justify-content: center;
+}
+.cart-badge {
+  position: absolute; top: 1px; right: 1px;
+  background: var(--primary); color: #fff;
+  font-size: 10px; font-weight: 900;
+  min-width: 17px; height: 17px; border-radius: 9px;
+  display: flex; align-items: center; justify-content: center; padding: 0 3px;
+  border: 2px solid var(--bg);
+}
+.user-avatar {
+  width: 30px; height: 30px;
+  background: linear-gradient(135deg, var(--primary), #60A5FA);
+  color: #fff; font-size: 13px; font-weight: 800;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+}
+.navbar-user {
+  display: flex; align-items: center; gap: 4px;
+  margin-left: 8px; padding-left: 12px;
+  border-left: 1px solid var(--border);
+}
+@media (max-width: 600px) {
+  .nav-link { padding: 6px 8px; font-size: 13px; }
+  .navbar-brand { font-size: 16px; }
+}

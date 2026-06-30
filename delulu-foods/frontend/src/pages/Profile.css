@@ -1,0 +1,36 @@
+.profile-page { padding: 36px 0 60px; }
+.profile-layout { display: grid; grid-template-columns: 250px 1fr; gap: 24px; align-items: start; }
+.profile-sidebar { padding: 28px 20px; position: sticky; top: 72px; text-align: center; }
+.profile-avatar {
+  width: 72px; height: 72px;
+  background: linear-gradient(135deg, var(--primary), #60A5FA);
+  color: #fff; font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 28px; font-weight: 900; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 14px; box-shadow: 0 0 24px rgba(59,130,246,0.35);
+}
+.profile-user-name { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 17px; font-weight: 800; color: var(--text-1); margin-bottom: 4px; }
+.profile-email { font-size: 13px; color: var(--text-2); margin-bottom: 16px; }
+.profile-meta { display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px; }
+.profile-meta span { font-size: 13px; color: var(--text-2); font-weight: 500; background: var(--bg-3); border: 1px solid var(--border); padding: 6px 14px; border-radius: var(--r-full); }
+.profile-nav { display: flex; flex-direction: column; gap: 4px; text-align: left; }
+.profile-nav-item { padding: 11px 14px; background: none; border: none; font-size: 14px; font-weight: 600; color: var(--text-2); border-radius: var(--r-md); cursor: pointer; text-align: left; border-left: 3px solid transparent; transition: all 0.15s; }
+.profile-nav-item:hover  { background: var(--bg-3); color: var(--text-1); }
+.profile-nav-item.active { background: var(--primary-light); color: var(--primary); font-weight: 800; border-left-color: var(--primary); }
+.profile-main { padding: 32px; }
+.profile-section-title { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 20px; font-weight: 900; color: var(--text-1); margin-bottom: 24px; letter-spacing: -0.01em; }
+.profile-section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.profile-section-header .profile-section-title { margin-bottom: 0; }
+.add-addr-form { padding: 20px; margin-bottom: 20px; background: var(--bg-3); border: 1px solid var(--border); border-radius: var(--r-lg); }
+.addresses-list { display: flex; flex-direction: column; gap: 12px; }
+.addr-card { display: flex; align-items: flex-start; justify-content: space-between; padding: 14px 16px; border: 1.5px solid var(--border-2); border-radius: var(--r-md); gap: 12px; background: var(--bg-3); transition: border-color 0.2s; }
+.addr-card:hover { border-color: var(--border); }
+.addr-card.default { border-color: var(--primary); background: var(--primary-light); }
+.addr-info { flex: 1; }
+.addr-label-badge { display: inline-block; background: var(--primary); color: #fff; font-size: 11px; font-weight: 800; padding: 2px 9px; border-radius: var(--r-full); margin-right: 6px; }
+.default-badge    { display: inline-block; background: var(--green-bg); color: var(--green); font-size: 11px; font-weight: 800; padding: 2px 9px; border-radius: var(--r-full); }
+.addr-full { font-size: 13px; color: var(--text-2); margin-top: 6px; line-height: 1.5; }
+@media (max-width: 768px) {
+  .profile-layout { grid-template-columns: 1fr; }
+  .profile-sidebar { position: static; }
+}

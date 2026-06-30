@@ -1,0 +1,56 @@
+.order-detail-page { padding: 28px 0 60px; }
+.back-btn { margin-bottom: 20px; }
+.od-layout { display: grid; grid-template-columns: 1fr 290px; gap: 20px; align-items: start; }
+.od-main { display: flex; flex-direction: column; gap: 16px; }
+.od-header-card { padding: 22px; }
+.od-header-top  { display: flex; justify-content: space-between; align-items: flex-start; }
+.od-restaurant  { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 22px; font-weight: 900; color: var(--text-1); letter-spacing: -0.02em; }
+.od-number      { font-size: 13px; color: var(--text-3); margin-top: 4px; }
+.od-date        { font-size: 12px; color: var(--text-3); margin-top: 2px; }
+.od-tracking-card { padding: 22px; }
+.od-section-title { font-size: 12px; font-weight: 800; color: var(--text-3); margin-bottom: 16px; text-transform: uppercase; letter-spacing: 0.07em; }
+.tracking-steps { display: flex; margin-bottom: 16px; overflow-x: auto; padding-bottom: 6px; }
+.tracking-step { display: flex; flex-direction: column; align-items: center; position: relative; flex: 1; min-width: 70px; }
+.ts-dot { width: 13px; height: 13px; border-radius: 50%; background: var(--bg-3); border: 2px solid var(--border-2); z-index: 1; transition: all 0.3s; }
+.tracking-step.done .ts-dot    { background: var(--primary); border-color: var(--primary); box-shadow: 0 0 8px rgba(59,130,246,0.5); }
+.tracking-step.current .ts-dot { background: var(--primary); border-color: var(--primary); box-shadow: 0 0 0 4px rgba(59,130,246,0.2); }
+.ts-line { position: absolute; top: 6px; left: 50%; width: 100%; height: 2px; background: var(--border-2); }
+.tracking-step.done .ts-line { background: var(--primary); opacity: 0.5; }
+.ts-label { font-size: 10px; color: var(--text-3); text-align: center; margin-top: 7px; max-width: 68px; line-height: 1.3; }
+.tracking-step.done .ts-label, .tracking-step.current .ts-label { color: var(--primary); font-weight: 700; }
+.tracking-agent { font-size: 13px; color: var(--text-2); margin-bottom: 6px; }
+.tracking-eta   { font-size: 13px; color: var(--text-2); }
+.od-items-card  { padding: 22px; }
+.od-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+.od-item:last-child { border-bottom: none; }
+.od-item-info   { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
+.od-item-name   { font-weight: 600; color: var(--text-1); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.od-item-qty    { background: var(--bg-3); border-radius: var(--r-full); padding: 2px 8px; font-size: 11px; color: var(--text-3); font-weight: 700; flex-shrink: 0; }
+.od-item-total  { font-weight: 800; color: var(--text-1); flex-shrink: 0; }
+.od-instructions { font-size: 13px; color: var(--text-2); margin-top: 12px; padding: 10px 14px; background: var(--bg-3); border-radius: var(--r-md); border-left: 3px solid var(--primary); }
+.od-review-card { padding: 22px; }
+.od-review-prompt { display: flex; align-items: center; justify-content: space-between; font-size: 15px; font-weight: 700; color: var(--text-1); }
+.star-picker { display: flex; gap: 6px; margin-bottom: 14px; }
+.star { font-size: 30px; color: var(--bg-3); cursor: pointer; transition: all 0.15s; }
+.star:hover, .star.filled { color: var(--yellow); transform: scale(1.1); }
+.review-input { margin-bottom: 14px; }
+.od-bill-col    { display: flex; flex-direction: column; gap: 14px; }
+.od-bill-card   { padding: 22px; position: sticky; top: 72px; }
+.od-address-card{ padding: 22px; }
+.bill-row { display: flex; justify-content: space-between; font-size: 14px; color: var(--text-2); padding: 7px 0; }
+.bill-row span:last-child { color: var(--text-1); font-weight: 500; }
+.bill-row.discount span { color: var(--green); font-weight: 700; }
+.bill-divider { height: 1px; background: var(--border); margin: 10px 0; }
+.bill-total { display: flex; justify-content: space-between; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 18px; font-weight: 900; color: var(--text-1); margin-bottom: 16px; }
+.payment-info { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); }
+.payment-method-badge { font-size: 13px; color: var(--text-2); }
+.payment-status { font-size: 11px; font-weight: 800; padding: 3px 10px; border-radius: var(--r-full); letter-spacing: 0.04em; }
+.payment-status.paid     { background: var(--green-bg);  color: var(--green); }
+.payment-status.pending  { background: var(--yellow-bg); color: var(--yellow); }
+.payment-status.refunded { background: rgba(96,165,250,0.1); color: #60A5FA; }
+.payment-status.failed   { background: var(--red-bg);    color: var(--red); }
+.od-address-text { font-size: 14px; color: var(--text-2); line-height: 1.65; }
+@media (max-width: 768px) {
+  .od-layout { grid-template-columns: 1fr; }
+  .od-bill-card { position: static; }
+}

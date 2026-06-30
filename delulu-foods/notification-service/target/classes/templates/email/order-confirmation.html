@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Order Confirmed!</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: #f5f5f5; margin: 0; padding: 0; }
+        .container { max-width: 600px; margin: 40px auto; background: #ffffff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+        .header { background: linear-gradient(135deg, #2ECC71, #27AE60); padding: 40px 30px; text-align: center; }
+        .header h1 { color: #ffffff; margin: 0; font-size: 26px; font-weight: 700; }
+        .header .check { font-size: 48px; margin-bottom: 10px; }
+        .body { padding: 40px 30px; }
+        .greeting { font-size: 20px; font-weight: 600; color: #1a1a1a; margin-bottom: 12px; }
+        .text { font-size: 15px; color: #555555; line-height: 1.7; }
+        .order-box { background: #f0fff4; border: 1px solid #b7ebc7; border-radius: 8px; padding: 20px; margin: 24px 0; }
+        .order-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid #d4f0dd; font-size: 14px; }
+        .order-row:last-child { border-bottom: none; font-weight: 700; font-size: 15px; color: #1a1a1a; }
+        .order-row .label { color: #555; }
+        .order-row .value { color: #1a1a1a; font-weight: 600; }
+        .status-badge { display: inline-block; background: #2ECC71; color: white; padding: 4px 14px; border-radius: 20px; font-size: 13px; font-weight: 600; }
+        .cta-button { display: inline-block; background: #FF6B35; color: #ffffff; text-decoration: none; padding: 14px 32px; border-radius: 8px; font-size: 15px; font-weight: 600; margin: 16px 0; }
+        .footer { background: #f9f9f9; padding: 24px 30px; text-align: center; border-top: 1px solid #eee; }
+        .footer p { font-size: 12px; color: #999; margin: 4px 0; }
+        .footer a { color: #FF6B35; text-decoration: none; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <div class="check">✅</div>
+        <h1>Order Confirmed!</h1>
+    </div>
+    <div class="body">
+        <div class="greeting">Hey <span th:text="${customerName}">Foodie</span>!</div>
+        <p class="text">
+            Your order has been confirmed and the restaurant is getting started.
+            Hang tight — good food is on its way! 🍽️
+        </p>
+
+        <div class="order-box">
+            <div class="order-row">
+                <span class="label">Order Number</span>
+                <span class="value" th:text="${orderNumber}">DLF-20240601-00001</span>
+            </div>
+            <div class="order-row">
+                <span class="label">Status</span>
+                <span><span class="status-badge">Confirmed</span></span>
+            </div>
+            <div class="order-row">
+                <span class="label">Total Paid</span>
+                <span class="value">₹<span th:text="${#numbers.formatDecimal(finalAmount, 1, 2)}">0.00</span></span>
+            </div>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="https://app.delulufoods.com/orders" class="cta-button">Track Your Order →</a>
+        </div>
+
+        <p class="text" style="margin-top:20px; font-size:13px; color:#888;">
+            Estimated delivery time: <strong>30–45 minutes</strong>.
+            You'll receive updates as your order progresses.
+        </p>
+    </div>
+    <div class="footer">
+        <p>© 2024 Delulu Foods Pvt. Ltd.</p>
+        <p><a href="#">Help Center</a> · <a href="mailto:support@delulufoods.com">Contact Support</a></p>
+    </div>
+</div>
+</body>
+</html>

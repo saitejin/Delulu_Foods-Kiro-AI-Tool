@@ -1,0 +1,36 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: payment-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/delulu_payments?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: 9840
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  instance:
+    prefer-ip-address: true
+
+# Razorpay-style gateway config (replace with real keys in production)
+delulu:
+  payment:
+    gateway-key-id: "rzp_test_delulu_key"
+    gateway-key-secret: "delulu_secret_key_replace_in_prod"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
